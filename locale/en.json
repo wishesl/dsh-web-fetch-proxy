@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web fetch proxy",
+    "description": "Adds the Web fetch proxy provider for web_fetch. Configure it in Settings → Web fetch proxy or on this bundle's page in Plugins: follow the process proxy policy, connect directly, use one fixed HTTP(S) proxy, or resolve a PAC script per URL (cached 300 seconds by default, with the last good copy kept when a refresh fails). Set web_fetch to this provider in Settings → Web search and fetch, or by saving the plugin page, which selects it automatically. Applies to web_fetch only; loopback addresses stay direct; PAC helpers that need synchronous DNS and SOCKS PAC results are unsupported; proxy credentials are stored in the local profile configuration. After disabling or removing the plugin, switch the fetch provider back if the web setting still names it."
+  }
+}

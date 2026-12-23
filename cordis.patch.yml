@@ -1,0 +1,6 @@
+# Inserts the web_fetch proxy provider. A matching row id lets the user override its config in the
+# profile patch without touching this package. The provider is selected from the web settings or by
+# saving this plugin's own settings page; installation alone leaves the current fetch provider alone.
+- insert:
+    - id: web-fetch-proxy
+      name: '@local/dsh-web-fetch-proxy'

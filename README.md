@@ -1,4 +1,4 @@
-# 网页抓取代理（@local/dsh-web-fetch-proxy）
+# 网页抓取代理（dsh-web-fetch-proxy）
 
 为 DSH 的 `web_fetch` 单独配置出网方式，不改动模型调用、网页搜索等其他流量。
 
@@ -14,7 +14,7 @@
 
 ## 使用
 
-1. 在 **插件** 页面安装本地目录后启用。
+1. 在 **插件 → 添加插件** 里从 npm 安装 `dsh-web-fetch-proxy`，或安装本地目录后启用。
 2. 打开 **设置 → 网页抓取代理**。
 3. 选择模式并填写地址，点击保存。
 4. 保存本页即可；如果页面顶部显示 `web_fetch` 当前使用的不是本插件，也可以点击“设为 web_fetch 的提供方”（或在“网页搜索与获取”设置里选择 `Web fetch proxy`）。
@@ -35,6 +35,8 @@
 ## English
 
 Gives `web_fetch` its own outbound routing without changing model calls, web search, or other traffic.
+
+Install `dsh-web-fetch-proxy` from npm on the Plugins page, or add a local copy of this package there, then enable it.
 
 - Registers the `web-fetch-proxy` fetch provider for the DSH web seam. Installing the plugin does not change the current fetch provider by itself.
 - Modes: follow the process proxy policy, connect directly, use one fixed `http://` or `https://` proxy (credentials may be in the URL), or evaluate a PAC script per URL and fall back through its `DIRECT` / `PROXY` / `HTTPS` entries.

@@ -1,11 +1,11 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-web-fetch-proxy',
+  id: 'dsh-web-fetch-proxy',
   factory(require) {
     const React = require('react')
     const h = React.createElement
     const { useCallback, useId, useState, useSyncExternalStore } = React
 
-    const PACKAGE_NAME = '@local/dsh-web-fetch-proxy'
+    const PACKAGE_NAME = 'dsh-web-fetch-proxy'
     const ENTRY_ID = 'web-fetch-proxy'
     const PROVIDER_ID = 'web-fetch-proxy'
     const NS = 'webFetchProxy'

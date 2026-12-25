@@ -3,4 +3,4 @@
 # saving this plugin's own settings page; installation alone leaves the current fetch provider alone.
 - insert:
     - id: web-fetch-proxy
-      name: '@local/dsh-web-fetch-proxy'
+      name: 'dsh-web-fetch-proxy'

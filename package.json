@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-fetch-proxy",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Per-web_fetch proxy configuration: follow the process policy, connect directly, use a fixed HTTP(S) proxy, or route through a PAC script, with a settings page in the web UI.",
   "type": "module",
   "license": "MIT",
@@ -14,7 +14,7 @@
     "pac"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
@@ -49,7 +49,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-web": ">=0.3.0-rc.2 <0.4.0",
+    "@deepseek-ai/dsh-web": "^0.4.0-rc.1",
     "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0"
   },
   "dependencies": {
